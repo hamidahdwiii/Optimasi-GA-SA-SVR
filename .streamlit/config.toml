@@ -1,0 +1,30 @@
+[theme]
+base = "light"
+primaryColor = "#7a4526"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f7f1ea"
+textColor = "#2e1d13"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+borderColor = "#e3d6c9"
+blueTextColor = "#6f4327"
+blueBackgroundColor = "#f7f1ea"
+dataframeHeaderBackgroundColor = "#f7f1ea"
+baseRadius = "4px"
+headingFontSizes = ["2rem", "1.4rem", "1.1rem"]
+headingFontWeights = [600, 600, 600]
+
+[server]
+maxUploadSize = 50
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[logger]
+hideWelcomeMessage = true
+
+[runner]
+magicEnabled = false
